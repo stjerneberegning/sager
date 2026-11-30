@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-25",
+ "opdateret": "2026-11-30",
  "sager": [
   {
    "nr": "2026-1-1",
@@ -267,6 +267,17 @@
    ],
    "start": "2026-11-24",
    "lic": "2027-02-01"
+  },
+  {
+   "nr": "2026-11-6",
+   "titel": "Energioptimering",
+   "titel_en": "Energioptimering",
+   "type": "Energioptimering",
+   "fag": [
+    "HVAC"
+   ],
+   "start": "2026-11-23",
+   "lic": "2026-11-30"
   }
  ],
  "kommende": [
