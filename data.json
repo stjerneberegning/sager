@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-30",
+ "opdateret": "2026-12-01",
  "sager": [
   {
    "nr": "2026-1-1",
@@ -278,6 +278,17 @@
    ],
    "start": "2026-11-23",
    "lic": "2026-11-30"
+  },
+  {
+   "nr": "2026-11-7",
+   "titel": "Højskole daginstitution",
+   "titel_en": "Højskole daginstitution",
+   "type": "Tilbudsberegning",
+   "fag": [
+    "Ventilation"
+   ],
+   "start": "2026-11-30",
+   "lic": "2026-12-04"
   }
  ],
  "kommende": [
